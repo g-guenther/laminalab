@@ -36,5 +36,5 @@ Training was performed with following features:
 - 80 training patches
 - 32 validation patches
 - U-Net architecture and training parameters:
-  see [LaminaLab_Experiment03.py](scr/LaminaLab_Experiment03.py)
+  see [LaminaLab_Experiment03.py](src/LaminaLab_Experiment03.py)
 - Training was performed on the CPU and stopped after epoch 3.
