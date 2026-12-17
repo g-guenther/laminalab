@@ -38,3 +38,7 @@ Training was performed with following features:
 - U-Net architecture and training parameters:
   see [LaminaLab_Experiment03.py](src/LaminaLab_Experiment03.py)
 - Training was performed on the CPU and stopped after epoch 3.
+
+## Training Preview
+
+![training_preview_epoch_055](./output/Training_Previews/epoch_055/validation_contact_sheet.png)
