@@ -26,10 +26,10 @@ The following models are included.
 
 [**Experiment03_Trainingsstand_Epoche3.pth:**](model/Experiment03_Trainingsstand_Epoche3.pth)
 Last saved training status.
-- Saved epoch: 2
+- Saved epoch: 55
 - Contains the training status for possible continuation.
 
-[**Experiment02_Fallback.pth:**](model/Experiment02_Fallback.pth) Tried-and-true initial model from Experiment 02, Epoch 28.
+[**Experiment02_Fallback.pth:**](model/Experiment02_Fallback.pth) Approved initial model from Experiment 02, Epoch 28.
 
 ## Training
 Training was performed with following features:
@@ -37,7 +37,7 @@ Training was performed with following features:
 - 32 validation patches
 - U-Net architecture and training parameters:
   see [LaminaLab_Experiment03.py](src/LaminaLab_Experiment03.py)
-- Training was performed on the CPU and stopped after epoch 3.
+- Training was performed on the CPU and stopped after epoch 55.
 
 ## Training Preview
 
