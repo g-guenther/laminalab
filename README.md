@@ -41,4 +41,4 @@ Training was performed with following features:
 
 ## Training Preview
 
-![training_preview_epoch_055](./output/Training_Previews/epoch_195/validation_contact_sheet.png)
+![training_preview_epoch_055](./output/Training_Previews/epoch_190/validation_contact_sheet.png)
