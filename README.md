@@ -21,15 +21,15 @@ The following models are included.
 
 [**Experiment03_best_unet.pth:**](model/Experiment03_best_unet.pth) Best model so far from Experiment 03.
 - Best epoch according to checkpoint: 1
-- Validation Dice: 0.4993413414307404
-- Saved threshold: 0.9
+- Validation Dice: 0.525
+- Saved threshold: 0.90
 
 [**Experiment03_Trainingsstand_Epoche3.pth:**](model/Experiment03_Trainingsstand_Epoche3.pth)
 Last saved training status.
 - Saved epoch: 55
 - Contains the training status for possible continuation.
 
-[**Experiment02_Fallback.pth:**](model/Experiment02_Fallback.pth) Approved initial model from Experiment 02, Epoch 28.
+[**Experiment02_Fallback.pth:**](model/Experiment02_Fallback.pth) Approved initial model from Experiment 02, Epoch 200.
 
 ## Training
 Training was performed with following features:
@@ -41,4 +41,4 @@ Training was performed with following features:
 
 ## Training Preview
 
-![training_preview_epoch_055](./output/Training_Previews/epoch_055/validation_contact_sheet.png)
+![training_preview_epoch_055](./output/Training_Previews/epoch_195/validation_contact_sheet.png)
