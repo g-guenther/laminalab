@@ -20,7 +20,7 @@ from scipy.ndimage import distance_transform_edt
 # --------------------------- Configuration ---------------------------
 SEED = 42
 BATCH_SIZE = 4
-EPOCHS = 20
+EPOCHS = 200
 LEARNING_RATE = 1e-4
 THRESHOLD = 0.5
 # Scan validation predictions at these thresholds. The best validation Dice
